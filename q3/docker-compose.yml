@@ -1,0 +1,11 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: cartcraft-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - cartcraft_mongo_data:/data/db
+
+volumes:
+  cartcraft_mongo_data:
